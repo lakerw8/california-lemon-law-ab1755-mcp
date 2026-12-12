@@ -1,0 +1,37 @@
+{
+  "name": "lemontrack-mcp",
+  "mcpName": "com.mylemontrack/lemontrack-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and stdio MCP bridge for LemonTrack — deterministic California Lemon Law (Song-Beverly & AB 1755 / SB 26) statutory lookup, buyback math, arbitration rules, and live NHTSA recall checks.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://mylemontrack.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lakerw8/california-lemon-law-ab1755-mcp.git",
+    "directory": "packages/lemontrack-mcp"
+  },
+  "bin": {
+    "lemontrack-mcp": "bin/lemontrack-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "california-lemon-law",
+    "song-beverly",
+    "ab1755",
+    "sb26",
+    "nhtsa",
+    "recalls",
+    "buyback-calculator",
+    "cli"
+  ],
+  "dependencies": {}
+}

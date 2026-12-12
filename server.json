@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.mylemontrack/lemontrack-mcp",
+  "title": "LemonTrack — California Lemon Law & AB 1755",
+  "description": "California Lemon Law (AB 1755 & Song-Beverly) brand rules, buyback math & live NHTSA recalls.",
+  "version": "1.1.0",
+  "websiteUrl": "https://mylemontrack.com/mcp",
+  "icons": [
+    {
+      "src": "https://mylemontrack.com/icon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mylemontrack.com/api/mcp"
+    }
+  ]
+}
