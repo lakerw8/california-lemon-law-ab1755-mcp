@@ -1,5 +1,6 @@
 # California Lemon Law (AB 1755 / SB 26) Open Dataset & MCP Server
 
+[![Glama MCP Connector](https://glama.ai/mcp/connectors/com.mylemontrack/lemontrack-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mylemontrack/lemontrack-mcp)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.mylemontrack%2Flemontrack--mcp-1f6f54)](https://registry.modelcontextprotocol.io/v0.1/servers?search=lemontrack)
 [![npm version](https://img.shields.io/npm/v/lemontrack-mcp?color=d97706)](https://www.npmjs.com/package/lemontrack-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
