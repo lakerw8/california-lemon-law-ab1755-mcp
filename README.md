@@ -6,6 +6,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Website](https://img.shields.io/badge/Live%20Tools-mylemontrack.com-1e293b)](https://mylemontrack.com)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lakerw8-california-lemon-law-ab1755-mcp-208573eb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lakerw8-california-lemon-law-ab1755-mcp-208573eb)
+
 Open, audited California Lemon Law (**Song-Beverly Consumer Warranty Act** & **AB 1755 / SB 26**) dataset, **zero-auth Streamable HTTP MCP server**, and **zero-dependency CLI / stdio MCP bridge** maintained by [**LemonTrack**](https://mylemontrack.com).
 
 > **Self-Help Data & Software Only — Not Legal Advice:** LemonTrack publishes audited public regulatory data (California DCA ACP & NHTSA) and deterministic statutory formulas for consumer self-help and developer research. It is **not a law firm**, is **not a Lawyer Referral Service**, and does not provide legal advice. Always verify live [CA DCA ACP](https://www.dca.ca.gov/acp/manuflist.shtml) filings before sending formal notice.

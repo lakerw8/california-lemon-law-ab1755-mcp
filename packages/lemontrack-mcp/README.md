@@ -1,5 +1,7 @@
 # `lemontrack-mcp`
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lakerw8-california-lemon-law-ab1755-mcp-208573eb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lakerw8-california-lemon-law-ab1755-mcp-208573eb)
+
 Zero-dependency CLI and stdio **Model Context Protocol (MCP)** bridge for **[LemonTrack](https://mylemontrack.com)** — deterministic California Lemon Law ground truth (Song-Beverly Consumer Warranty Act & AB 1755 / SB 26), audited 28-automaker opt-in notice registry, statutory buyback math, California arbitration lookup, and live NHTSA recall & VIN checks.
 
 - **Zero runtime dependencies** (uses native Node.js 18.17+ `fetch` and `node:readline`)
